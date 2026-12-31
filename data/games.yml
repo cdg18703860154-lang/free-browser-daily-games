@@ -26,6 +26,12 @@ games:
     ours: false
     added: "2026-11-19"
     desc: "Daily dive of 7 general-trivia prompts; rarer valid answers score deeper."
+  - name: "IndianKrillion"
+    url: "https://indiankrillion.org/"
+    section: rare-answer
+    ours: true
+    added: "2027-01-01"
+    desc: "Daily Indian culture quiz with 7 questions; answer in English or Latin transliteration in 25 seconds; rarer accepted answers score more."
   - name: "Krillion Pokemon pack"
     url: "https://krillion.cc/krillion-pokemon/"
     section: rare-answer
@@ -97,7 +103,7 @@ games:
     section: directories
     ours: false
     added: "2026-11-19"
-    desc: "Indie games tagged \"daily\"."
+    desc: "Indie games tagged "daily"."
   - name: "Listdle"
     url: "https://listdle.com/"
     section: directories
