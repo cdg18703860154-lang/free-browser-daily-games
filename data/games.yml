@@ -32,6 +32,12 @@ games:
     ours: true
     added: "2027-01-01"
     desc: "Daily Indian culture quiz with 7 questions; answer in English or Latin transliteration in 25 seconds; rarer accepted answers score more."
+  - name: "Underground Krillion"
+    url: "https://undergroundkrillion.org/"
+    section: rare-answer
+    ours: true
+    added: "2027-01-02"
+    desc: "You have 25 seconds per clue to name a track, project, artist or producer in this daily seven-question quiz on UK and US underground rap."
   - name: "Krillion Pokemon pack"
     url: "https://krillion.cc/krillion-pokemon/"
     section: rare-answer
@@ -103,7 +109,7 @@ games:
     section: directories
     ours: false
     added: "2026-11-19"
-    desc: "Indie games tagged "daily"."
+    desc: 'Indie games tagged "daily".'
   - name: "Listdle"
     url: "https://listdle.com/"
     section: directories
